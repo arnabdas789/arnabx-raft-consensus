@@ -10,3 +10,6 @@
 ---
 
 - **Live Engine:** [https://arnabdas789.github.io/arnabx-raft-consensus/](https://arnabdas789.github.io/arnabx-raft-consensus/)
+
+---
+⚡ **Part of the [31-Pillar ArnabX Ecosystem](https://github.io)** • Verified Autonomous Build
